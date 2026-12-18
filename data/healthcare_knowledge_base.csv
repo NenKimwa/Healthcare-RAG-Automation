@@ -1,0 +1,12 @@
+
+id,category,title,content,keywords
+1,appointments,Booking an appointment,"Patients can request an appointment by contacting the clinic through its designated booking channel. Appointment requests are subject to availability.",appointment booking schedule availability
+2,appointments,Rescheduling an appointment,"Patients who need to change an appointment should contact the clinic before the scheduled date. A new appointment depends on available slots.",reschedule change appointment date
+3,appointments,Appointment confirmation,"An appointment is confirmed only after the clinic communicates confirmation to the patient. Submitting a request does not automatically guarantee a booking.",confirmation booking status
+4,administration,Required appointment information,"Patients may be asked to provide their full name, preferred appointment date and the type of service requested when making an appointment.",patient details appointment information
+5,administration,Medical records request,"Patients who need copies of their medical records should submit a request through the clinic's authorised records process. Identity verification may be required.",medical records documentation request
+6,administration,General enquiries,"Administrative enquiries about services and appointment procedures can be directed to the clinic's designated enquiry channel.",general enquiries information
+7,privacy,Patient information privacy,"Personal and health information should only be accessed or shared by authorised personnel for legitimate healthcare or administrative purposes.",privacy confidentiality patient information
+8,escalation,Clinical questions,"Questions involving diagnosis, treatment decisions, medication or interpretation of medical results should be referred to an appropriately qualified healthcare professional.",clinical questions medical advice escalation
+9,escalation,Urgent medical concerns,"A person experiencing a medical emergency should seek immediate assistance from local emergency services or the nearest appropriate emergency facility. An automated information assistant must not delay emergency care.",emergency urgent medical assistance
+10,services,Service information,"Information about available healthcare services should be provided using approved and current service descriptions. The assistant must not invent services that are not listed in its knowledge base.",healthcare services service information
